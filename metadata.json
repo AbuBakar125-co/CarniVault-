@@ -1,0 +1,6 @@
+{
+  "name": "CarniVault",
+  "description": "Premium tactical freeze-dried meats for survival, overlanding, outdoor adventures, and reliable daily nutrition. 25-year shelf life, 100% American sourced.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
